@@ -78,7 +78,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; }
 .seg { font-family: var(--font-digit); font-weight: 400; color: var(--seg); letter-spacing: .04em; }
 .btn { background: var(--btn); border-radius: 6px; box-shadow: var(--shadow); padding: 6px 10px; font-weight: 700; }
 .btn:active { transform: translateY(1px); }
-.btn.sq { width: 40px; height: 40px; padding: 0; background: rgba(255,255,255,.35); }
+.btn.sq { width: 40px; height: 40px; padding: 0; font-size: 26px; background: rgba(255,255,255,.35); }
 
 /* ================= DASHBOARD GRID ================= */
 .dash {
